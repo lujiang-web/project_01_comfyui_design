@@ -1,0 +1,64 @@
+# AI短剧生成工具配置
+# V0 MVP - 固定规格
+
+project:
+  name: ai_short_drama
+  version: 0.1.0
+  output_dir: ./outputs
+
+# V0 固定规格
+video:
+  resolution: [1080, 1920]  # 9:16 竖屏
+  fps: 24
+  duration: 30  # 秒
+  shots: 6      # 镜头数
+  protagonist: 1 # 主角数
+
+# ComfyUI 配置
+comfyui:
+  api_url: http://127.0.0.1:8188
+  timeout: 300
+  max_concurrent: 2
+  workflow_dir: ./workflows
+
+# LLM 配置
+llm:
+  provider: openai
+  model: gpt-4o
+  api_key_env: OPENAI_API_KEY
+  max_retries: 3
+
+# TTS 配置
+tts:
+  provider: edge
+  voice: zh-CN-XiaoxiaoNeural
+  rate: "+0%"
+  volume: "+0%"
+
+# FFmpeg 配置
+ffmpeg:
+  path: ffmpeg
+  threads: 8
+
+# 缓存配置
+cache:
+  enabled: true
+  cache_dir: ./cache
+  # 各阶段缓存目录
+  subdirs:
+    scripts: ./cache/scripts
+    storyboards: ./cache/storyboards
+    prompts: ./cache/prompts
+    renders: ./cache/renders
+    audio: ./cache/audio
+
+# Prompt 版本 (用于缓存 key)
+prompt:
+  version: v0.1
+  style: cinematic
+  renderer: comfy
+
+# 日志配置
+logging:
+  level: INFO
+  format: json

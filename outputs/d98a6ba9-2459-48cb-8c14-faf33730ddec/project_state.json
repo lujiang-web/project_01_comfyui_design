@@ -1,0 +1,18 @@
+{
+  "id": "d98a6ba9-2459-48cb-8c14-faf33730ddec",
+  "name": "古装悬疑",
+  "genre": "古装悬疑",
+  "status": "completed",
+  "created_at": "2026-05-21 09:06:50.240894",
+  "updated_at": "2026-05-21 10:14:08.504668",
+  "manifest_version": "1.2.2",
+  "output_dir": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec",
+  "script_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\script.json",
+  "storyboard_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\storyboard.json",
+  "prompts_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\prompts.json",
+  "timeline_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\timeline.json",
+  "video_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\古装悬疑_d98a6ba9.mp4",
+  "subtitle_path": null,
+  "shot_count": 0,
+  "duration": 0.0
+}

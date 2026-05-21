@@ -1,0 +1,122 @@
+[
+  {
+    "shot_id": "shot_001",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition, ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge, 1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance, close-up shot, portrait, head and shoulders, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal, mystery atmosphere, eerie, unknown, dark shadows, low key lighting, single light source, high contrast, cool, dark blue-grey, muted tones, desaturated, cold blue grade, character neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance",
+    "environment_prompt": "ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge",
+    "style_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition",
+    "camera_prompt": "close-up shot, portrait, head and shoulders, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1boy",
+    "face_lock": "detailed face, handsome man",
+    "outfit_lock": "traditional hanfu, dark robe, ancient chinese noble attire",
+    "character_seed": "149bc964",
+    "generated": false,
+    "output_path": null
+  },
+  {
+    "shot_id": "shot_002",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition, ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge, 1adult, traditional clothing, ancient chinese garments, casual hairstyle, natural appearance, medium shot, waist up, standard framing, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal, neutral mood, balanced, calm atmosphere, natural ambient light, soft fill, natural contrast, neutral, natural colors, natural, neutral grade, figure neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1adult, traditional clothing, ancient chinese garments, casual hairstyle, natural appearance",
+    "environment_prompt": "ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge",
+    "style_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition",
+    "camera_prompt": "medium shot, waist up, standard framing, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1adult",
+    "face_lock": "detailed face, neutral expression",
+    "outfit_lock": "traditional clothing, ancient chinese garments",
+    "character_seed": "f494e067",
+    "generated": false,
+    "output_path": null
+  },
+  {
+    "shot_id": "shot_003",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition, ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge, 1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance, close-up shot, portrait, head and shoulders, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal, neutral mood, balanced, calm atmosphere, natural ambient light, soft fill, natural contrast, neutral, natural colors, natural, neutral grade, character neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance",
+    "environment_prompt": "ancient chinese street,   traditional streets,   ancient china,   lantern-lit streets,   wet pavement,   light fog,   moonlight,   red lanterns,   courtyard walls,   stone bridge",
+    "style_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition",
+    "camera_prompt": "close-up shot, portrait, head and shoulders, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1boy",
+    "face_lock": "detailed face, handsome man",
+    "outfit_lock": "traditional hanfu, dark robe, ancient chinese noble attire",
+    "character_seed": "149bc964",
+    "generated": false,
+    "output_path": null
+  },
+  {
+    "shot_id": "shot_004",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition, ancient chinese interior,   han dynasty style,   ancient china,   atmospheric tension,   ink wash mood,   cold moonlight,   oil lamps,   chiaroscuro,   carved screens,   wooden desk, 1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance, medium shot, waist up, standard framing, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal, mystery atmosphere, eerie, unknown, dark shadows, low key lighting, single light source, high contrast, cool, dark blue-grey, muted tones, desaturated, cold blue grade, character neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance",
+    "environment_prompt": "ancient chinese interior,   han dynasty style,   ancient china,   atmospheric tension,   ink wash mood,   cold moonlight,   oil lamps,   chiaroscuro,   carved screens,   wooden desk",
+    "style_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition",
+    "camera_prompt": "medium shot, waist up, standard framing, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1boy",
+    "face_lock": "detailed face, handsome man",
+    "outfit_lock": "traditional hanfu, dark robe, ancient chinese noble attire",
+    "character_seed": "149bc964",
+    "generated": false,
+    "output_path": null
+  },
+  {
+    "shot_id": "shot_005",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame, ancient chinese aesthetic, traditional beauty, ink wash painting influence, elegant minimalism, atmospheric depth, subtle mist, lantern lighting, dramatic shadows, cool moonlight tones, desaturated palette, historical texture, refined composition, ancient chinese interior, yamen office, ancient china, daylight, natural light, official interior, dust in sunlight, harsh daylight, hard daylight, incense burner, harsh contrast, wooden screens, wooden desk, 1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance, establishing shot, wide angle, full body, wide cinematic framing, environment visible, room visible, scene setting, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal, neutral mood, balanced, calm atmosphere, natural ambient light, soft fill, natural contrast, neutral, natural colors, natural, neutral grade, character neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance",
+    "environment_prompt": "ancient chinese interior, yamen office, ancient china, daylight, natural light, official interior, dust in sunlight, harsh daylight, hard daylight, incense burner, harsh contrast, wooden screens, wooden desk",
+    "style_prompt": "cinematic still frame, ancient chinese aesthetic, traditional beauty, ink wash painting influence, elegant minimalism, atmospheric depth, subtle mist, lantern lighting, dramatic shadows, cool moonlight tones, desaturated palette, historical texture, refined composition",
+    "camera_prompt": "establishing shot, wide angle, full body, wide cinematic framing, environment visible, room visible, scene setting, camera panning, horizontal movement, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1boy",
+    "face_lock": "detailed face, handsome man",
+    "outfit_lock": "traditional hanfu, dark robe, ancient chinese noble attire",
+    "character_seed": "6940da7d",
+    "generated": false,
+    "output_path": null
+  },
+  {
+    "shot_id": "shot_006",
+    "metadata": {
+      "version": "v0_keyframe_quality",
+      "style": "cinematic",
+      "renderer": "comfy"
+    },
+    "main_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition, ancient chinese interior,   yamen office,   ancient china,   official interior,   incense burner,   harsh contrast,   wooden screens,   wooden desk, 1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance, extreme close-up, detail focus, facial closeup, zoom in, push in, focus on subject, mystery atmosphere, subtle tension, dramatic reveal, tense atmosphere, suspenseful, urgency, on edge, hard directional light, practical light source, high contrast, cool, desaturated with red accents, desaturated, teal orange, character neutral maintaining composure, lantern mounted on wall, lantern hanging from beam, lantern on stone post, lantern grounded, natural hand placement, normal hand anatomy, relaxed arms, proper neck length, normal neck proportions, correct head-to-body ratio, natural body proportions, balanced figure",
+    "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution, duplicate face, multiple faces, extra head, merged face, extra body, long neck, thin neck, distorted neck, elongated neck, bad proportions, deformed fingers, malformed hands, poorly drawn hands, fused fingers, missing fingers, extra digits, twisted fingers, broken fingers, disfigured, mutated limbs, long torso, short legs, elongated body, disproportionate body, wrong hand shape, floating lantern, hovering lantern, lantern in midair, lantern floating, fingers gripping, finger overlap, hand gesture, raised hand, arm raised",
+    "character_prompt": "1boy, traditional hanfu, dark robe, ancient chinese noble attire, short casual hair, natural appearance",
+    "environment_prompt": "ancient chinese interior,   yamen office,   ancient china,   official interior,   incense burner,   harsh contrast,   wooden screens,   wooden desk",
+    "style_prompt": "cinematic still frame,   ancient chinese aesthetic,   traditional beauty,   ink wash painting influence,   elegant minimalism,   atmospheric depth,   subtle mist,   lantern lighting,   dramatic shadows,   cool moonlight tones,   desaturated palette,   historical texture,   refined composition",
+    "camera_prompt": "extreme close-up, detail focus, facial closeup, zoom in, push in, focus on subject, mystery atmosphere, subtle tension, dramatic reveal",
+    "gender_lock": "1boy",
+    "face_lock": "detailed face, handsome man",
+    "outfit_lock": "traditional hanfu, dark robe, ancient chinese noble attire",
+    "character_seed": "149bc964",
+    "generated": false,
+    "output_path": null
+  }
+]

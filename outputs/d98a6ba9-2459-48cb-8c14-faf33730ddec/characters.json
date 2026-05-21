@@ -1,0 +1,35 @@
+{
+  "characters": {
+    "char1": {
+      "character_id": "char1",
+      "character_name": "捕快",
+      "gender": "1boy",
+      "face": "detailed face, handsome man",
+      "outfit": "traditional hanfu, dark robe, ancient chinese noble attire",
+      "hair": "short casual hair, natural appearance",
+      "age": null,
+      "seed": "149bc964"
+    },
+    "char_2": {
+      "character_id": "char_2",
+      "character_name": "",
+      "gender": "1adult",
+      "face": "detailed face, neutral expression",
+      "outfit": "traditional clothing, ancient chinese garments",
+      "hair": "casual hairstyle, natural appearance",
+      "age": null,
+      "seed": "f494e067"
+    },
+    "char2": {
+      "character_id": "char2",
+      "character_name": "嫌疑人",
+      "gender": "1boy",
+      "face": "detailed face, handsome man",
+      "outfit": "traditional hanfu, dark robe, ancient chinese noble attire",
+      "hair": "short casual hair, natural appearance",
+      "age": null,
+      "seed": "6940da7d"
+    }
+  },
+  "primary_character": "char1"
+}

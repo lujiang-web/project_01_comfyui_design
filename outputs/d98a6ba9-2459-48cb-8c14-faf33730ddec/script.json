@@ -1,0 +1,106 @@
+{
+  "title": "古装悬疑",
+  "logline": "捕快深入调查一起离奇的古代案件",
+  "genre": "古装悬疑",
+  "acts": [
+    {
+      "id": 1,
+      "title": "第一幕",
+      "scenes": [
+        {
+          "id": "s1",
+          "title": "案发",
+          "location": "室外",
+          "time_of_day": "夜晚",
+          "dialogues": [
+            {
+              "character_id": "char1",
+              "character_name": "捕快",
+              "text": "这里有可疑的痕迹",
+              "emotion": "curious"
+            }
+          ],
+          "narration": "深夜，街道上发生了一起离奇案件"
+        },
+        {
+          "id": "s2",
+          "title": "现场",
+          "location": "室外",
+          "time_of_day": "夜晚",
+          "dialogues": [
+            {
+              "character_id": "char1",
+              "character_name": "捕快",
+              "text": "死者是本地的富商",
+              "emotion": "neutral"
+            }
+          ],
+          "narration": null
+        },
+        {
+          "id": "s3",
+          "title": "线索",
+          "location": "室内",
+          "time_of_day": "夜晚",
+          "dialogues": [
+            {
+              "character_id": "char1",
+              "character_name": "捕快",
+              "text": "有第三方人的血迹...",
+              "emotion": "shocked"
+            }
+          ],
+          "narration": null
+        },
+        {
+          "id": "s4",
+          "title": "嫌疑",
+          "location": "室内",
+          "time_of_day": "白天",
+          "dialogues": [
+            {
+              "character_id": "char2",
+              "character_name": "嫌疑人",
+              "text": "我当晚在家中，哪也没去",
+              "emotion": "defensive"
+            }
+          ],
+          "narration": null
+        },
+        {
+          "id": "s5",
+          "title": "对峙",
+          "location": "室内",
+          "time_of_day": "白天",
+          "dialogues": [
+            {
+              "character_id": "char1",
+              "character_name": "捕快",
+              "text": "证据指向你，还不认罪?",
+              "emotion": "angry"
+            }
+          ],
+          "narration": null
+        },
+        {
+          "id": "s6",
+          "title": "真相",
+          "location": "室内",
+          "time_of_day": "夜晚",
+          "dialogues": [
+            {
+              "character_id": "char2",
+              "character_name": "嫌疑人",
+              "text": "好吧...是我做的",
+              "emotion": "defeated"
+            }
+          ],
+          "narration": "真相终于大白..."
+        }
+      ]
+    }
+  ],
+  "duration_estimate": 30.0,
+  "target_shots": 6,
+  "target_duration": 30
+}

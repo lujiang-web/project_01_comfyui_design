@@ -1,0 +1,75 @@
+{
+  "version": "v0_keyframe_quality",
+  "name": "Base Keyframe Generator - Quality Optimized",
+  "description": "竖屏关键帧生成 - 质量优化版",
+  "resolution": {
+    "primary": [1024, 1536],
+    "fallback": [832, 1216]
+  },
+  "quality_prefix": "cinematic still frame, high quality, detailed face, realistic lighting, film look, dramatic composition",
+  "negative_prompt": "low quality, blurry, deformed, bad anatomy, bad hands, extra fingers, watermark, text, logo, jpeg artifacts, worst quality, low resolution",
+  "defaults": {
+    "steps": 32,
+    "cfg": 5.8,
+    "sampler": "dpmpp_2m karras"
+  },
+  "nodes": {
+    "1": {
+      "inputs": {
+        "ckpt_name": "RealVisXL_V5.0_fp16.safetensors"
+      },
+      "class_type": "CheckpointLoaderSimple"
+    },
+    "2": {
+      "inputs": {
+        "text": "${positive_prompt}",
+        "clip": ["1", 1]
+      },
+      "class_type": "CLIPTextEncode"
+    },
+    "3": {
+      "inputs": {
+        "text": "${negative_prompt}",
+        "clip": ["1", 1]
+      },
+      "class_type": "CLIPTextEncode"
+    },
+    "4": {
+      "inputs": {
+        "width": "${width}",
+        "height": "${height}",
+        "batch_size": 1
+      },
+      "class_type": "EmptyLatentImage"
+    },
+    "5": {
+      "inputs": {
+        "seed": "${seed}",
+        "steps": "${steps}",
+        "cfg": "${cfg}",
+        "sampler_name": "dpmpp_2m",
+        "scheduler": "karras",
+        "positive": ["2", 0],
+        "negative": ["3", 0],
+        "latent_image": ["4", 0],
+        "model": ["1", 0],
+        "denoise": 1.0
+      },
+      "class_type": "KSampler"
+    },
+    "6": {
+      "inputs": {
+        "samples": ["5", 0],
+        "vae": ["1", 2]
+      },
+      "class_type": "VAEDecode"
+    },
+    "7": {
+      "inputs": {
+        "filename_prefix": "shot",
+        "images": ["6", 0]
+      },
+      "class_type": "SaveImage"
+    }
+  }
+}

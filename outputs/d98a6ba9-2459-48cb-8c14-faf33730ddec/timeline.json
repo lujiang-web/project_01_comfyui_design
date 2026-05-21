@@ -1,0 +1,71 @@
+{
+  "project_id": "d98a6ba9-2459-48cb-8c14-faf33730ddec",
+  "total_duration": 38.0,
+  "fps": 24,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "items": [
+    {
+      "shot_id": "shot_001",
+      "start_time": 0.0,
+      "end_time": 5.0,
+      "duration": 5.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_001_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_001.wav",
+      "subtitle": "捕快 这里有可疑的痕迹",
+      "transition": "cut"
+    },
+    {
+      "shot_id": "shot_002",
+      "start_time": 5.0,
+      "end_time": 9.0,
+      "duration": 4.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_002_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_002.wav",
+      "subtitle": "深夜，街道上发生了一起离奇案件",
+      "transition": "cut"
+    },
+    {
+      "shot_id": "shot_003",
+      "start_time": 9.0,
+      "end_time": 14.0,
+      "duration": 5.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_003_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_003.wav",
+      "subtitle": "捕快 死者是本地的富商",
+      "transition": "cut"
+    },
+    {
+      "shot_id": "shot_004",
+      "start_time": 14.0,
+      "end_time": 19.0,
+      "duration": 5.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_004_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_004.wav",
+      "subtitle": "捕快 有第三方人的血迹...",
+      "transition": "cut"
+    },
+    {
+      "shot_id": "shot_005",
+      "start_time": 19.0,
+      "end_time": 24.0,
+      "duration": 5.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_005_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_005.wav",
+      "subtitle": "嫌疑人 我当晚在家中，哪也没去",
+      "transition": "cut"
+    },
+    {
+      "shot_id": "shot_006",
+      "start_time": 24.0,
+      "end_time": 38.0,
+      "duration": 14.0,
+      "image_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\renders\\shot_006_00004_.png",
+      "audio_path": "outputs\\d98a6ba9-2459-48cb-8c14-faf33730ddec\\audio\\shot_006.wav",
+      "subtitle": "捕快 证据指向你，还不认罪?",
+      "transition": "cut"
+    }
+  ]
+}

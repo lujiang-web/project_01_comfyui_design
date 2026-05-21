@@ -1,0 +1,136 @@
+{
+  "project_id": "d98a6ba9-2459-48cb-8c14-faf33730ddec",
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "s1",
+      "sequence_number": 1,
+      "shot_type": "近景",
+      "camera_movement": "固定",
+      "description": "案发 - 捕快: 这里有可疑的痕迹...",
+      "duration_estimate": 5.0,
+      "character_focus": [
+        "char1"
+      ],
+      "character_name": "捕快",
+      "location": "室外",
+      "time_of_day": "夜晚",
+      "mood": "悬疑",
+      "lighting": "冷光",
+      "dialogue": "这里有可疑的痕迹",
+      "narration": null,
+      "rendered": false,
+      "rendered_path": null
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "s1",
+      "sequence_number": 2,
+      "shot_type": "中景",
+      "camera_movement": "固定",
+      "description": "旁白: 深夜，街道上发生了一起离奇案件",
+      "duration_estimate": 4.0,
+      "character_focus": [],
+      "character_name": null,
+      "location": "室外",
+      "time_of_day": "夜晚",
+      "mood": "normal",
+      "lighting": "冷光",
+      "dialogue": null,
+      "narration": "深夜，街道上发生了一起离奇案件",
+      "rendered": false,
+      "rendered_path": null
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "s2",
+      "sequence_number": 3,
+      "shot_type": "近景",
+      "camera_movement": "固定",
+      "description": "现场 - 捕快: 死者是本地的富商...",
+      "duration_estimate": 5.0,
+      "character_focus": [
+        "char1"
+      ],
+      "character_name": "捕快",
+      "location": "室外",
+      "time_of_day": "夜晚",
+      "mood": "normal",
+      "lighting": "冷光",
+      "dialogue": "死者是本地的富商",
+      "narration": null,
+      "rendered": false,
+      "rendered_path": null
+    },
+    {
+      "id": "shot_004",
+      "scene_id": "s3",
+      "sequence_number": 4,
+      "shot_type": "中景",
+      "camera_movement": "平移",
+      "description": "线索 - 捕快: 有第三方人的血迹......",
+      "duration_estimate": 5.0,
+      "character_focus": [
+        "char1"
+      ],
+      "character_name": "捕快",
+      "location": "室内",
+      "time_of_day": "夜晚",
+      "mood": "悬疑",
+      "lighting": "冷光",
+      "dialogue": "有第三方人的血迹...",
+      "narration": null,
+      "rendered": false,
+      "rendered_path": null
+    },
+    {
+      "id": "shot_005",
+      "scene_id": "s4",
+      "sequence_number": 5,
+      "shot_type": "场景镜头",
+      "camera_movement": "固定",
+      "description": "嫌疑 - 嫌疑人: 我当晚在家中，哪也没去...",
+      "duration_estimate": 5.0,
+      "character_focus": [
+        "char2"
+      ],
+      "character_name": "嫌疑人",
+      "location": "室内",
+      "time_of_day": "白天",
+      "mood": "normal",
+      "lighting": "自然光",
+      "dialogue": "我当晚在家中，哪也没去",
+      "narration": null,
+      "rendered": false,
+      "rendered_path": null
+    },
+    {
+      "id": "shot_006",
+      "scene_id": "s5",
+      "sequence_number": 6,
+      "shot_type": "特写",
+      "camera_movement": " zoom_in",
+      "description": "对峙 - 捕快: 证据指向你，还不认罪?..., 真相 - 嫌疑人: 好吧...是我做的..., 旁白: 真相终于大白...",
+      "duration_estimate": 14.0,
+      "character_focus": [
+        "char1"
+      ],
+      "character_name": "捕快",
+      "location": "室内",
+      "time_of_day": "白天",
+      "mood": "紧张",
+      "lighting": "自然光",
+      "dialogue": "证据指向你，还不认罪?",
+      "narration": null,
+      "rendered": false,
+      "rendered_path": null
+    }
+  ],
+  "total_duration": 38.0,
+  "shot_count": 6,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24
+}
